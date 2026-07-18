@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page Title -->
+    <title>Contact — SUSHI ROLL</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Boxicons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="container">
+
+        <a href="index.html" class="logo">
+            <img src="https://i.pinimg.com/736x/a2/3d/7e/a23d7e7fcbdf873c17f5ca44c8796b7d.jpg" alt="Sushi Restaurant Logo">
+        </a>
+
+        <nav class="navbar">
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="menu.html" class="nav-link">Menu</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <button class="icon-btn"><i class="bx bx-search"></i></button>
+            <button class="icon-btn"><i class="bx bx-user"></i></button>
+            <button class="icon-btn cart-btn">
+                <i class="bx bx-shopping-bag"></i>
+                <span class="cart-count">0</span>
+            </button>
+        </div>
+
+    </div>
+
+</header>
+
+<!-- Contact Hero -->
+<section class="menu-hero">
+    <div class="container menu-hero__inner">
+        <span class="eyebrow">get in touch</span>
+        <h1>Book a table</h1>
+        <p>Walk in any time, or reserve ahead so it's ready ​when you are. Questions about the menu, allergens, or a private booking? Send us a message.</p>
+    </div>
+</section>
+
+<!-- Contact Body -->
+<section class="contact-body">
+    <div class="container contact-layout">
+
+        <!-- Form -->
+        <form class="contact-form" id="contactForm">
+
+            <h2>Send a message</h2>
+
+            <div class="form-row">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+            </div>
+
+            <div class="form-row">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+
+            <div class="form-row form-row--split">
+                <div>
+                    <label for="guests">Guests</label>
+                    <input type="number" id="guests" name="guests" min="1" max="20" placeholder="2">
+                </div>
+                <div>
+                    <label for="date">Date</label>
+                    <input type="date" id="date" name="date">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Let us know the occasion, time, or any allergies we should plan for."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary">Send Message</button>
+
+            <p class="form-note" id="formNote" hidden>Thanks — we'll get back to you shortly.</p>
+
+        </form>
+
+        <!-- Info -->
+        <div class="contact-info">
+
+            <div class="visit__block visit__block--left">
+                <i class='bx bx-time-five'></i>
+                <div>
+                    <h3>Opening Hours</h3>
+                    <p>Mon–Fri: 12pm – 10pm<br>Sat–Sun: 12pm – 11pm</p>
+                </div>
+            </div>
+
+            <div class="visit__block visit__block--left">
+                <i class='bx bx-map'></i>
+                <div>
+                    <h3>Find Us</h3>
+                    <p>24 Harbour Street<br>Amman, Jordan</p>
+                </div>
+            </div>
+
+            <div class="visit__block visit__block--left">
+                <i class='bx bx-phone'></i>
+                <div>
+                    <h3>Phone</h3>
+                    <p>+962 6 000 0000</p>
+                </div>
+            </div>
+
+            <div class="visit__block visit__block--left">
+                <i class='bx bx-envelope'></i>
+                <div>
+                    <h3>Email</h3>
+                    <p>hello@sushiroll.example</p>
+                </div>
+            </div>
+
+            <div class="contact-map">
+                <iframe
+                    src="https://maps.google.com/maps?q=Amman%2C%20Jordan&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Map showing restaurant location">
+                </iframe>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container footer__inner">
+
+        <div class="footer__brand">
+            <a href="index.html" class="logo">
+                <img src="https://i.pinimg.com/736x/a2/3d/7e/a23d7e7fcbdf873c17f5ca44c8796b7d.jpg" alt="Sushi Restaurant Logo">
+            </a>
+            <p>Sushi, cut to order.</p>
+        </div>
+
+        <nav class="footer__nav">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="footer__social">
+            <a href="#" class="icon-btn"><i class='bx bxl-instagram'></i></a>
+            <a href="#" class="icon-btn"><i class='bx bxl-facebook'></i></a>
+            <a href="#" class="icon-btn"><i class='bx bxl-tiktok'></i></a>
+        </div>
+
+    </div>
+
+    <p class="footer__bottom">© 2026 Sushi Roll. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

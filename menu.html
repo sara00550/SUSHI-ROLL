@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page Title -->
+    <title>Menu — SUSHI ROLL</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Boxicons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="container">
+
+        <a href="index.html" class="logo">
+            <img src="https://i.pinimg.com/736x/a2/3d/7e/a23d7e7fcbdf873c17f5ca44c8796b7d.jpg" alt="Sushi Restaurant Logo">
+        </a>
+
+        <nav class="navbar">
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="menu.html" class="nav-link active">Menu</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <button class="icon-btn"><i class="bx bx-search"></i></button>
+            <button class="icon-btn"><i class="bx bx-user"></i></button>
+            <button class="icon-btn cart-btn">
+                <i class="bx bx-shopping-bag"></i>
+                <span class="cart-count">0</span>
+            </button>
+        </div>
+
+    </div>
+
+</header>
+
+<!-- Menu Hero -->
+<section class="menu-hero">
+    <div class="container menu-hero__inner">
+        <span class="eyebrow">est. on the belt</span>
+        <h1>the menu</h1>
+        <p>Hand-rolled daily, from nigiri and maki to katsu and gyoza.</p>
+    </div>
+</section>
+
+<!-- Category quick nav -->
+<nav class="category-nav">
+    <div class="container category-nav__inner">
+        <a href="#sushi" class="category-link">Sushi &amp; Rolls</a>
+        <a href="#mains" class="category-link">Main Dishes</a>
+        <a href="#sides" class="category-link">Hot &amp; Cold Sides</a>
+        <a href="#drinks" class="category-link">Drinks</a>
+    </div>
+</nav>
+
+<!-- Menu Body -->
+<section class="menu-body">
+    <div class="container menu-body__inner">
+
+        <!-- Sushi & Rolls -->
+        <div class="menu-category" id="sushi">
+            <h2 class="menu-category__title">Sushi &amp; Rolls</h2>
+            <p class="menu-category__intro">Cut and rolled to order, plate by plate.</p>
+
+            <ul class="menu-list">
+
+                <li class="menu-item">
+                    <div class="menu-item__head">
+                        <h3 class="menu-item__name">Salmon Nigiri</h3>
+                        <span class="menu-item__leader"></span>
+                        <span class="menu-item__price">£4.50</span>
+                    </div>
+                    <p class="menu-item__desc">Silky raw salmon pressed over seasoned rice, finished with a torch for a hint of smoke.</p>
+                </li>
+
+                <li class="menu-item">
+                    <div class="menu-item__head">
+                        <h3 class="menu-item__name">Spicy Tuna Roll</h3>
+                        <span class="menu-item__leader"></span>
+                        <span class="menu-item__price">£6.50</span>
+                    </div>
+                    <p class="menu-item__desc">Hand-cut tuna, chilli mayo and cucumber, rolled tight and sliced to order.</p>
+                </li>
+
+                <li class="menu-item">
+                    <div class="menu-item__head">
+                        <h3 class="menu-item__name">Dragon Roll</h3>
+                        <span class="menu-item__leader"></span>
+                        <span class="menu-item__price">£8.50</span>
+                    </div>
+                    <p class="menu-item__desc">Prawn tempura and avocado, wrapped in eel and a sweet soy glaze.</p>
+                </li>
+
+                <li class="menu-item">
+                    <div class="menu-item__head">
+                        <h3 class="menu-item__name">Tuna Sashimi</h3>
+                        <span class="menu-item__leader"></span>
+                        <span class="menu-item__price">£8.50</span>
+                    </div>
+                    <p class="menu-item__desc">Five precise cuts of yellowfin tuna, nothing else.</p>
+                </li>
+
+                <li class="menu-item">
+                    <div class="menu-item__head">
+                        <h3 class="menu-item__name">Vegetable Maki <span class="diet-badge">VG</span></h3>
+                        <span class="menu-item__leader"></span>
+                        <span class="menu-item__price">£5.00</span>
+                    </div>
+                    <p class="menu-item__desc">Cucumber, avocado and pickled radish, rolled in nori and rice.</p>
+                </li>
+
+            </ul>
+        </div>
+
+        <!-- Main Dishes -->
+        <div class="menu-category" id="mains">
+            <h2 class="menu-category__title">Main Dishes</h2>
+            <p class="menu-category__intro">For when a few small plates won't cut it.</p>
+
+            <ul class="menu-list">
+
+                <li class="menu-item">
+                    <div class="menu-item__head">
+                        <h3 class="menu-item__name">Chicken Katsu Curry</h3>
+                        <span class="menu-item__leader"></span>
+                        <span class="menu-item__price">£11.00</span>
+                    </div>
+                    <p class="menu-item__desc">Panko-crumbed chicken thigh, mild curry sauce, steamed rice.</p>
+                </li>
+
+                <li class="menu-item">
+                    <div class="menu-item__head">
+                        <h3 class="menu-item__name">Teriyaki Salmon</h3>
+                        <span class="menu-item__leader"></span>
+                        <span class="menu-item__price">£12.50</span>
+                    </div>
+                    <p class="menu-item__desc">Grilled salmon fillet glazed in-house, sesame greens on the side.</p>
+                </li>
+
+                <li class="menu-item">
+                    <div class="menu-item__head">
+                        <h3 class="menu-item__name">Prawn Tempura Udon</h3>
+                        <span class="menu-item__leader"></span>
+                        <span class="menu-item__price">£11.50</span>
+                    </div>
+                    <p class="menu-item__desc">Thick udon noodles in dashi broth, four pieces of prawn tempura.</p>
+                </li>
+
+                <li class="menu-item">
+                    <div class="menu-item__head">
+                        <h3 class="menu-item__name">Vegetable Ramen <span class="diet-badge">V</span></h3>
+                        <span class="menu-item__leader"></span>
+                        <span class="menu-item__price">£9.50</span>
+                    </div>
+                    <p class="menu-item__desc">Miso broth, charred corn, soft egg, spring onion.</p>
+                </li>
+
+            </ul>
+        </div>
+
+        <!-- Sides -->
+        <div class="menu-category" id="sides">
+            <h2 class="menu-category__title">Hot &amp; Cold Sides</h2>
+            <p class="menu-category__intro">Built to share, or not.</p>
+
+            <h3 class="menu-subtitle">Hot</h3>
+            <ul class="menu-list">
+
+                <li class="menu-item">
+                    <div class="menu-item__head">
+                        <h3 class="menu-item__name">Vegetable Gyoza <span class="diet-badge">VG</span></h3>
+                        <span class="menu-item__leader"></span>
+                        <span class="menu-item__price">£6.50</span>
+                    </div>
+                    <p class="menu-item__desc">Pan-fried dumplings, cabbage and mushroom, chilli oil on the side.</p>
+                </li>
+
+                <li class="menu-item">
+                    <div class="menu-item__head">
+                        <h3 class="menu-item__name">Prawn Katsu</h3>
+                        <span class="menu-item__leader"></span>
+                        <span class="menu-item__price">£7.00</span>
+                    </div>
+                    <p class="menu-item__desc">Panko king prawns, curry dip.</p>
+                </li>
+
+                <li class="menu-item">
+                    <div class="menu-item__head">
+                        <h3 class="menu-item__name">Miso Soup <span class="diet-badge">VG</span></h3>
+                        <span class="menu-item__leader"></span>
+                        <span class="menu-item__price">£3.50</span>
+                    </div>
+                    <p class="menu-item__desc">Dashi, tofu, wakame, spring onion.</p>
+                </li>
+
+                <li class="menu-item">
+                    <div class="menu-item__head">
+                        <h3 class="menu-item__name">Edamame <span class="diet-badge">VG</span></h3>
+                        <span class="menu-item__leader"></span>
+                        <span class="menu-item__price">£4.00</span>
+                    </div>
+                    <p class="menu-item__desc">Steamed and salted, served warm.</p>
+                </li>
+
+            </ul>
+
+            <h3 class="menu-subtitle">Cold</h3>
+            <ul class="menu-list">
+
+                <li class="menu-item">
+                    <div class="menu-item__head">
+                        <h3 class="menu-item__name">Seaweed Salad <span class="diet-badge">VG</span></h3>
+                        <span class="menu-item__leader"></span>
+                        <span class="menu-item__price">£4.50</span>
+                    </div>
+                    <p class="menu-item__desc">Wakame in sesame dressing, chilled.</p>
+                </li>
+
+                <li class="menu-item">
+                    <div class="menu-item__head">
+                        <h3 class="menu-item__name">Pickled Cucumber <span class="diet-badge">VG</span></h3>
+                        <span class="menu-item__leader"></span>
+                        <span class="menu-item__price">£3.50</span>
+                    </div>
+                    <p class="menu-item__desc">Rice vinegar, ginger, toasted sesame.</p>
+                </li>
+
+            </ul>
+        </div>
+
+        <!-- Drinks -->
+        <div class="menu-category" id="drinks">
+            <h2 class="menu-category__title">Drinks</h2>
+            <p class="menu-category__intro">Something to go with all of the above.</p>
+
+            <ul class="menu-list">
+
+                <li class="menu-item">
+                    <div class="menu-item__head">
+                        <h3 class="menu-item__name">Sencha Green Tea <span class="diet-badge">VG</span></h3>
+                        <span class="menu-item__leader"></span>
+                        <span class="menu-item__price">£3.00</span>
+                    </div>
+                    <p class="menu-item__desc">Hot or iced, brewed to order.</p>
+                </li>
+
+                <li class="menu-item">
+                    <div class="menu-item__head">
+                        <h3 class="menu-item__name">Ramune Soda <span class="diet-badge">VG</span></h3>
+                        <span class="menu-item__leader"></span>
+                        <span class="menu-item__price">£3.50</span>
+                    </div>
+                    <p class="menu-item__desc">Original or strawberry, the classic marble bottle.</p>
+                </li>
+
+                <li class="menu-item">
+                    <div class="menu-item__head">
+                        <h3 class="menu-item__name">Umeshu Plum Wine</h3>
+                        <span class="menu-item__leader"></span>
+                        <span class="menu-item__price">£6.50</span>
+                    </div>
+                    <p class="menu-item__desc">Sweet and tart, served over ice.</p>
+                </li>
+
+                <li class="menu-item">
+                    <div class="menu-item__head">
+                        <h3 class="menu-item__name">Asahi Draft</h3>
+                        <span class="menu-item__leader"></span>
+                        <span class="menu-item__price">£5.50</span>
+                    </div>
+                    <p class="menu-item__desc">Crisp Japanese lager, 330ml.</p>
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
